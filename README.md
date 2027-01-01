@@ -10,13 +10,13 @@ Lightweight local development server stack (**PHP**, **Apache**, **Nginx**, **My
 
 ## Download
 
-Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/RustDev/releases/latest) — download **`RustDev_0.1.2_x64-setup.exe`** and run the installer:
+Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/RustDev/releases/latest) — download **`RustDev_0.1.3_x64-setup.exe`** and run the installer:
 
 | File | Size | Description |
 | --- | --- | --- |
-| `RustDev_0.1.2_x64-setup.exe` | 2.76 MB | Recommended Windows installer (NSIS) |
-| `RustDev_0.1.2_x64_en-US.msi` | 3.88 MB | Windows MSI installer |
-| `rustdev.exe` | 10.48 MB | Standalone portable executable |
+| `RustDev_0.1.3_x64-setup.exe` | 3.04 MB | Recommended Windows installer (NSIS — custom branded) |
+| `RustDev_0.1.3_x64_en-US.msi` | 4.14 MB | Windows MSI installer |
+| `rustdev.exe` | 10.77 MB | Standalone portable executable |
 
 ## Latest Bundled Stack (One-Click Download)
 | Component | Version | Component | Version |
@@ -29,7 +29,7 @@ Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/
 
 ## Key Features
 - **Fast Native Desktop App** with customizable **Liquid Glass** UI, Light / Dark / System themes, and **6 languages** (EN, ID, JA, ZH, ES, FR).
-- **One-Click Setup & Signed Updates** — detached Ed25519 `minisign` + SHA-256 verification, real-time download progress bar with Cancel, auto-start servers, **App Update checker**, and rollback history.
+- **One-Click Setup & Signed Updates** — detached Ed25519 `minisign` + SHA-256 verification, real-time download progress bar with Cancel, auto-start servers, **RustDev App Update checker**, accurate semantic version comparison, and rollback history.
 - **Quick App & Pretty URLs** — scaffold Blank PHP / Static HTML / Laravel projects in one click, custom local domains + `.test`/`.local`/`.localhost`, **HTTPS (`mkcert`)**, **Apply hosts (Admin)**, and auto-detected project roots.
 - **Service, Port & Database Tools** — auto-fix port conflicts, version switching, PHP extension toggles, per-service `Conf`/`Log` shortcuts, live `RAM · CPU` metrics, **Create/Backup/Restore DB**, **HeidiSQL**, **Share Tunnel** (`cloudflared`/`ngrok`), **`sc.exe` Windows Services**, **Start with Windows**, and **Run as Admin**.
 - **Clean Activity Log** — expandable, wrappable, copyable console with `OK` / `INFO` / `ERR` badges.
@@ -44,7 +44,7 @@ Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/
 Every release includes `SHA256SUMS.txt` alongside the installers.
 
 ```powershell
-Get-FileHash .\RustDev_0.1.2_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\RustDev_0.1.3_x64-setup.exe -Algorithm SHA256
 ```
 
 </details>
