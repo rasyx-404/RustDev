@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/rustdev-banner.jpg" alt="RustDev — A local development environment for PHP, databases, and Node.js" width="100%" />
+</p>
+
 # RustDev — RasyaTech Developer
 
 Lightweight local development server stack (**PHP**, **Apache**, **Nginx**, **MySQL/MariaDB**, **PostgreSQL**, **Redis**, **MongoDB**, **Node.js**, **phpMyAdmin**, **Git Bash**) built with **Rust + Tauri v2**.
@@ -14,12 +18,21 @@ Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/
 | `RustDev_0.1.2_x64_en-US.msi` | 3.88 MB | Windows MSI installer |
 | `rustdev.exe` | 10.48 MB | Standalone portable executable |
 
+## Latest Bundled Stack (One-Click Download)
+| Component | Version | Component | Version |
+| --- | --- | --- | --- |
+| **PHP** *(NTS VS18 x64)* | `8.6.1` | **Node.js** *(LTS)* | `26.15.1` |
+| **Apache** *(VS18 x64)* | `2.4.72` | **PostgreSQL** | `19.0-4` |
+| **MariaDB** *(MySQL)* | `13.1.2` | **MongoDB** | `9.0.9` |
+| **Nginx** *(Mainline)* | `1.31.11` | **Redis** | `8.12.2` |
+| **phpMyAdmin** | `5.2.3` | **Git Bash** *(MinGit)* | `2.56.1.2` |
+
 ## Key Features
-- **Lightweight native desktop app** with customizable **Liquid Glass** UI, Light / Dark / System themes, and **6 languages** (EN, ID, JA, ZH, ES, FR).
-- **One-Click Setup & 10-Component Signed Downloads** — PHP, Apache, MariaDB, phpMyAdmin, Nginx, Node.js LTS, Redis, Git Bash, PostgreSQL, and MongoDB verified via Ed25519 `minisign` + SHA-256, with real-time download bar, Cancel button, and auto-start.
-- **Quick App & Pretty URLs** — create Blank PHP / Static HTML / Laravel projects in one click, custom local domains + `.test`/`.local`/`.localhost`, **HTTPS (`mkcert`)**, **Apply hosts (Admin)**, and auto-detected project roots.
+- **Fast Native Desktop App** with customizable **Liquid Glass** UI, Light / Dark / System themes, and **6 languages** (EN, ID, JA, ZH, ES, FR).
+- **One-Click Setup & Signed Updates** — detached Ed25519 `minisign` + SHA-256 verification, real-time download progress bar with Cancel, auto-start servers, **App Update checker**, and rollback history.
+- **Quick App & Pretty URLs** — scaffold Blank PHP / Static HTML / Laravel projects in one click, custom local domains + `.test`/`.local`/`.localhost`, **HTTPS (`mkcert`)**, **Apply hosts (Admin)**, and auto-detected project roots.
 - **Service, Port & Database Tools** — auto-fix port conflicts, version switching, PHP extension toggles, per-service `Conf`/`Log` shortcuts, live `RAM · CPU` metrics, **Create/Backup/Restore DB**, **HeidiSQL**, **Share Tunnel** (`cloudflared`/`ngrok`), **`sc.exe` Windows Services**, **Start with Windows**, and **Run as Admin**.
-- **Clean Activity Log** — expandable, wrappable, copyable log console with `OK` / `INFO` / `ERR` badges.
+- **Clean Activity Log** — expandable, wrappable, copyable console with `OK` / `INFO` / `ERR` badges.
 - **System Tray** — minimize to tray with localized quick actions (*Start All*, *Stop All*, *phpMyAdmin*, *www*, *php.ini*, *Config*).
 
 ## System Requirements
