@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.9.0.schema.json
+PackageIdentifier: RasyaTech.RustDev
+PackageVersion: 0.1.3
+PackageLocale: en-US
+Publisher: RasyaTech Developer
+PublisherUrl: https://github.com/rasyx-404/RustDev
+PublisherSupportUrl: https://github.com/rasyx-404/RustDev/issues
+PackageName: RustDev
+PackageUrl: https://github.com/rasyx-404/RustDev
+License: Proprietary
+ShortDescription: Lightweight local development server stack for PHP, databases, and Node.js built with Rust & Tauri.
+Tags:
+  - php
+  - mysql
+  - mariadb
+  - apache
+  - nginx
+  - postgresql
+  - mongodb
+  - redis
+  - nodejs
+  - local-server
+Installers:
+  - Architecture: x64
+    InstallerType: nullsoft
+    Scope: user
+    InstallerUrl: https://github.com/rasyx-404/RustDev/releases/download/v0.1.3/RustDev_0.1.3_x64-setup.exe
+    InstallerSha256: E8614E49EC77D63DAB5E17DBDBDD7B304A05B9E590C4F2DF520FD0E418A637AA
+ManifestType: singleton
+ManifestVersion: 1.9.0
