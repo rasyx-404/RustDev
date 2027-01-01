@@ -6,17 +6,27 @@
 
 Lightweight local development server stack (**PHP**, **Apache**, **Nginx**, **MySQL/MariaDB**, **PostgreSQL**, **Redis**, **MongoDB**, **Node.js**, **phpMyAdmin**, **Git Bash**) built with **Rust + Tauri v2**.
 
-> This repository hosts **public release binaries only**. Source code is maintained in a separate private repository.
+> This repository hosts **public release binaries & package manifests only**. Source code is maintained in a separate private repository.
 
-## Download
+## Download & Install
 
-Get the latest Windows release from [**Releases**](https://github.com/rasyx-404/RustDev/releases/latest) — download **`RustDev_0.1.3_x64-setup.exe`** and run the installer:
+### Option 1 — Windows Installer *(Recommended)*
+Get the latest release from [**Releases**](https://github.com/rasyx-404/RustDev/releases/latest) — download **`RustDev_0.1.3_x64-setup.exe`** and run it:
 
 | File | Size | Description |
 | --- | --- | --- |
 | `RustDev_0.1.3_x64-setup.exe` | 3.04 MB | Recommended Windows installer (NSIS — custom branded) |
 | `RustDev_0.1.3_x64_en-US.msi` | 4.14 MB | Windows MSI installer |
 | `rustdev.exe` | 10.77 MB | Standalone portable executable |
+
+### Option 2 — Scoop Package *(Auto-verifies SHA-256)*
+```powershell
+scoop bucket add rustdev https://github.com/rasyx-404/RustDev
+scoop install rustdev
+```
+*(Or direct install: `scoop install https://raw.githubusercontent.com/rasyx-404/RustDev/main/bucket/rustdev.json`)*
+
+A **WinGet** singleton manifest is also included at [`packaging/winget/RasyaTech.RustDev.yaml`](packaging/winget/RasyaTech.RustDev.yaml).
 
 ## Latest Bundled Stack (One-Click Download)
 | Component | Version | Component | Version |
